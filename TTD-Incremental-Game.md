@@ -82,14 +82,14 @@ Game ini diimplementasikan dengan fitur-fitur:
 - Achievement
 - Auto-collect
 
-1. **Technical Overview**
-  1. _ **Target System Requirements** _
+2. **Technical Overview**
+  2.1. _ **Target System Requirements** _
 
 **Platform/OS** : Windows XP/7/8/8.1/10, Android 4.4 ke atas
 
 **RAM** : Windows 512MB, Android 512MB
 
-  1. _ **Tools Used** _
+  2.2. _ **Tools Used** _
 
 | **Users** | **Tool** | **Use** |
 | --- | --- | --- |
@@ -100,49 +100,49 @@ Game ini diimplementasikan dengan fitur-fitur:
  |
 | **Service** | Firebase | **8.3.0** |
 
-  2. _ **Engines &amp; Middleware** _
+  2.3. _ **Engines &amp; Middleware** _
 
 Game incremental ini dibuat menggunakan Unity 3D Engine. Game ini berbentuk 2D
 
-  1. _ **File Format** _
+  2.4. _ **File Format** _
 
 | **File type** | **Extension** | **Description** |
 | --- | --- | --- |
 | **Assets** | .png | Gamvar yang dipakai dalam game |
 | **Scripts** | .cs | Script Game |
 
-  1. _ **Technical Code** _
-    1. **Technical specification**
+  2.5. _ **Technical Code** _
+    2.5.1. **Technical specification**
 
 | **Type** | **Description** |
 | --- | --- |
 | **Platform** | Windows, Android |
 | **Programming language** | C# |
 
-1. **Technical Feature**
-  1. _ **Fitur A** _
+3. **Technical Feature**
+  3.1. _ **Fitur A** _
 
 _Penjelasan fitur dan problem yang dihadapi, dan solusinya_
 
-    1. **Solution 1**
+    3.1.1. **Solution 1**
 
 Tap collect ditambahkan agar player dapat tap untuk menghasilkan coin
 
-    1. **Solution 2**
+    3.1.2. **Solution 2**
 
 Tap area ditambahkan agar player dapat memainkannya hanya dengan tap pada area tertentu.
 
-    1. **Selected Implementation**
+    3.1.3. **Selected Implementation**
 
 Auto-collect system diterapkan agar player bisa tetap mengumpulkan resource secara otimatis tanpa perlu tap terus.
 
-1. **Technical Design**
-  1. _ **Class Diagram** _
+4. **Technical Design**
+  4.1. _ **Class Diagram** _
 
-  1. _ **Activity Diagram** _
+  4.2. _ **Activity Diagram** _
 
-1. **Administrative Data**
-  1. _ **Other** _
+5. **Administrative Data**
+  5.1. _ **Other** _
 
 | Item | Value | Note |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ Auto-collect system diterapkan agar player bisa tetap mengumpulkan resource seca
  |
  |
 
-1. **Reusable Codes**
+6. **Reusable Codes**
 
 - cs : Digunakan untuk mengatur achievement, menampilkan pop up notifikasi achievement, dan mengatur tipe-tipe achievement.
 
