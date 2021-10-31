@@ -1,0 +1,1 @@
+[TTD-Diffran Nur Cahyo-Chapter 9-id 50](https://docs.google.com/document/d/1zPvJo_rn8Ra9tydGHVjMXhF-XuheQwUg/edit?usp=sharing&ouid=106925050833307073112&rtpof=true&sd=true)
